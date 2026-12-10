@@ -21,12 +21,12 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 
 - [scheb/2fa](https://github.com/scheb/2fa) ([v8.9.0](https://github.com/scheb/2fa/releases/tag/v8.9.0), 1 week ago) - Two-factor authentication for Symfony applications 🔐
 - [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.15.0](https://github.com/Sylius/Stack/releases/tag/v0.15.0), 1 week ago) - The Sylius stack is a set of tools for your Symfony projects.
-- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.16.1](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.16.1), 4 months ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
+- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.16.1](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.16.1), 5 months ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
 
 #### 👷 Latest projects I've contributed to :
 
 
-- [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects. (4 days ago)
+- [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects. (5 days ago)
 - [stlgaits/linkedin-banner-preview](https://github.com/stlgaits/linkedin-banner-preview) - Preview your LinkedIn banner on company pages and profiles, desktop and mobile. Single-file build, nothing leaves your browser. (1 week ago)
 - [opencolibri/starter](https://github.com/opencolibri/starter) - Colibri Starter: Castor tooling to bootstrap and customize Sylius applications (monorepo of all opencolibri/starter-* packages) (3 weeks ago)
 - [opencolibri/starter-website](https://github.com/opencolibri/starter-website) - Former website of Colibri Starter, moved to the website/ folder of opencolibri/starter. (3 weeks ago)
@@ -37,11 +37,11 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 
 #### ⛵ Latest PRs :
 
-- [[Demo] Add make up, down, reset and test targets for the demo application](https://github.com/Sylius/Stack/pull/440) (OPEN, 4 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
-- [[Docs] Update outdated ResourceBundle class names](https://github.com/Sylius/Stack/pull/439) (MERGED, 4 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
-- [[TestApplication] Add a Makefile to run the test suites of the admin UI packages](https://github.com/Sylius/Stack/pull/438) (OPEN, 4 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
-- [[Docs] Stop extending the deprecated AbstractGrid in grid examples](https://github.com/Sylius/Stack/pull/437) (MERGED, 4 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
-- [[TestApplication] Stop extending the deprecated AbstractGrid in test applications](https://github.com/Sylius/Stack/pull/436) (OPEN, 4 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
+- [[Demo] Add make up, down, reset and test targets for the demo application](https://github.com/Sylius/Stack/pull/440) (OPEN, 5 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
+- [[Docs] Update outdated ResourceBundle class names](https://github.com/Sylius/Stack/pull/439) (MERGED, 5 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
+- [[TestApplication] Add a Makefile to run the test suites of the admin UI packages](https://github.com/Sylius/Stack/pull/438) (OPEN, 5 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
+- [[Docs] Stop extending the deprecated AbstractGrid in grid examples](https://github.com/Sylius/Stack/pull/437) (MERGED, 5 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
+- [[TestApplication] Stop extending the deprecated AbstractGrid in test applications](https://github.com/Sylius/Stack/pull/436) (OPEN, 5 days ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
 
 #### ⭐ Recent Stars
 
