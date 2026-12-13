@@ -19,17 +19,17 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 #### 🔭 Latest releases I've contributed to :
 
 
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.1](https://github.com/scheb/2fa/releases/tag/v7.16.1), 2 days ago) - Two-factor authentication for Symfony applications 🔐
-- [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 2 days ago) - The Sylius stack is a set of tools for your Symfony projects.
-- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.1](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.1), 2 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.1](https://github.com/scheb/2fa/releases/tag/v7.16.1), 3 days ago) - Two-factor authentication for Symfony applications 🔐
+- [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 3 days ago) - The Sylius stack is a set of tools for your Symfony projects.
+- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.1](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.1), 3 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
 
 #### 👷 Latest projects I've contributed to :
 
 
 - [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects. (1 week ago)
 - [stlgaits/linkedin-banner-preview](https://github.com/stlgaits/linkedin-banner-preview) - Preview your LinkedIn banner on company pages and profiles, desktop and mobile. Single-file build, nothing leaves your browser. (2 weeks ago)
-- [opencolibri/starter](https://github.com/opencolibri/starter) - Colibri Starter: Castor tooling to bootstrap and customize Sylius applications (monorepo of all opencolibri/starter-* packages) (4 weeks ago)
-- [opencolibri/starter-website](https://github.com/opencolibri/starter-website) - Former website of Colibri Starter, moved to the website/ folder of opencolibri/starter. (4 weeks ago)
+- [opencolibri/starter](https://github.com/opencolibri/starter) - Colibri Starter: Castor tooling to bootstrap and customize Sylius applications (monorepo of all opencolibri/starter-* packages) (1 month ago)
+- [opencolibri/starter-website](https://github.com/opencolibri/starter-website) - Former website of Colibri Starter, moved to the website/ folder of opencolibri/starter. (1 month ago)
 - [Sylius/BootstrapAdminUi](https://github.com/Sylius/BootstrapAdminUi) - [READ-ONLY] (5 months ago)
 - [Sylius/UiTranslations](https://github.com/Sylius/UiTranslations) - [READ-ONLY] (5 months ago)
 - [scheb/2fa](https://github.com/scheb/2fa) - Two-factor authentication for Symfony applications 🔐 (6 months ago)
@@ -37,8 +37,8 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 
 #### ⛵ Latest PRs :
 
-- [feat: Add LinkedIn, Twitter and dev-null.sh links to the footer](https://github.com/opencolibri/opencolibri.github.io/pull/13) (OPEN, 1 day ago) [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website
-- [add linkedin banners](https://github.com/opencolibri/assets/pull/1) (OPEN, 1 day ago) [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG)
+- [feat: Add LinkedIn, Twitter and dev-null.sh links to the footer](https://github.com/opencolibri/opencolibri.github.io/pull/13) (OPEN, 2 days ago) [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website
+- [add linkedin banners](https://github.com/opencolibri/assets/pull/1) (OPEN, 2 days ago) [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG)
 - [[Demo] Add make up, down, reset and test targets for the demo application](https://github.com/Sylius/Stack/pull/440) (OPEN, 1 week ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
 - [[Docs] Update outdated ResourceBundle class names](https://github.com/Sylius/Stack/pull/439) (MERGED, 1 week ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
 - [[TestApplication] Add a Makefile to run the test suites of the admin UI packages](https://github.com/Sylius/Stack/pull/438) (OPEN, 1 week ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
