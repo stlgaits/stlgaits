@@ -19,9 +19,9 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 #### 🔭 Latest releases I've contributed to :
 
 
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.2](https://github.com/scheb/2fa/releases/tag/v7.16.2), 1 day ago) - Two-factor authentication for Symfony applications 🔐
-- [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 4 days ago) - The Sylius stack is a set of tools for your Symfony projects.
-- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.1](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.1), 4 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.2](https://github.com/scheb/2fa/releases/tag/v7.16.2), 2 days ago) - Two-factor authentication for Symfony applications 🔐
+- [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 5 days ago) - The Sylius stack is a set of tools for your Symfony projects.
+- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.1](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.1), 5 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
 
 #### 👷 Latest projects I've contributed to :
 
@@ -37,8 +37,8 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 
 #### ⛵ Latest PRs :
 
-- [feat: Add LinkedIn, Twitter and dev-null.sh links to the footer](https://github.com/opencolibri/opencolibri.github.io/pull/13) (OPEN, 3 days ago) [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website
-- [add linkedin banners](https://github.com/opencolibri/assets/pull/1) (OPEN, 3 days ago) [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG)
+- [feat: Add LinkedIn, Twitter and dev-null.sh links to the footer](https://github.com/opencolibri/opencolibri.github.io/pull/13) (OPEN, 4 days ago) [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website
+- [add linkedin banners](https://github.com/opencolibri/assets/pull/1) (OPEN, 4 days ago) [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG)
 - [[Demo] Add make up, down, reset and test targets for the demo application](https://github.com/Sylius/Stack/pull/440) (OPEN, 1 week ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
 - [[Docs] Update outdated ResourceBundle class names](https://github.com/Sylius/Stack/pull/439) (MERGED, 1 week ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
 - [[TestApplication] Add a Makefile to run the test suites of the admin UI packages](https://github.com/Sylius/Stack/pull/438) (OPEN, 1 week ago) [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects.
@@ -54,7 +54,7 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 - [Spomky/ApiPlatformCon-2026](https://github.com/Spomky/ApiPlatformCon-2026) - Slides from ApiPlatformCon 2026.
 (2 months ago)
 - [mxschmitt/action-tmate](https://github.com/mxschmitt/action-tmate) - Debug your GitHub Actions via SSH by using tmate to get access to the runner system itself.
-(3 months ago)
+(4 months ago)
 
 #### ✨ My battleground
 
