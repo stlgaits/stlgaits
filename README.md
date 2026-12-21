@@ -19,8 +19,8 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 #### 🔭 Latest releases I've contributed to :
 
 
-- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.2](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.2), 3 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.17.0](https://github.com/scheb/2fa/releases/tag/v7.17.0), 4 days ago) - Two-factor authentication for Symfony applications 🔐
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 1 day ago) - Two-factor authentication for Symfony applications 🔐
+- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.2](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.2), 4 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
 - [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 1 week ago) - The Sylius stack is a set of tools for your Symfony projects.
 
 #### 👷 Latest projects I've contributed to :
@@ -32,8 +32,8 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 - [stlgaits/linkedin-banner-preview](https://github.com/stlgaits/linkedin-banner-preview) - Preview your LinkedIn banner on company pages and profiles, desktop and mobile. Single-file build, nothing leaves your browser. (3 weeks ago)
 - [opencolibri/starter](https://github.com/opencolibri/starter) - Colibri Starter: Castor tooling to bootstrap and customize Sylius applications (monorepo of all opencolibri/starter-* packages) (1 month ago)
 - [opencolibri/starter-website](https://github.com/opencolibri/starter-website) - Former website of Colibri Starter, moved to the website/ folder of opencolibri/starter. (1 month ago)
-- [Sylius/BootstrapAdminUi](https://github.com/Sylius/BootstrapAdminUi) - [READ-ONLY] (5 months ago)
-- [Sylius/UiTranslations](https://github.com/Sylius/UiTranslations) - [READ-ONLY] (5 months ago)
+- [Sylius/BootstrapAdminUi](https://github.com/Sylius/BootstrapAdminUi) - [READ-ONLY] (6 months ago)
+- [Sylius/UiTranslations](https://github.com/Sylius/UiTranslations) - [READ-ONLY] (6 months ago)
 - [scheb/2fa](https://github.com/scheb/2fa) - Two-factor authentication for Symfony applications 🔐 (6 months ago)
 - [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types. (8 months ago)
 
