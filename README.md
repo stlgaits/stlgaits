@@ -19,9 +19,9 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 #### 🔭 Latest releases I've contributed to :
 
 
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 3 days ago) - Two-factor authentication for Symfony applications 🔐
-- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.2](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.2), 6 days ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
-- [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 1 week ago) - The Sylius stack is a set of tools for your Symfony projects.
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 4 days ago) - Two-factor authentication for Symfony applications 🔐
+- [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.2](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.2), 1 week ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
+- [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 2 weeks ago) - The Sylius stack is a set of tools for your Symfony projects.
 
 #### 👷 Latest projects I've contributed to :
 
