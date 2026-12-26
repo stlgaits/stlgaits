@@ -19,7 +19,7 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 #### 🔭 Latest releases I've contributed to :
 
 
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 5 days ago) - Two-factor authentication for Symfony applications 🔐
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 6 days ago) - Two-factor authentication for Symfony applications 🔐
 - [Sylius/SyliusGridBundle](https://github.com/Sylius/SyliusGridBundle) ([v1.17.0-ALPHA.2](https://github.com/Sylius/SyliusGridBundle/releases/tag/v1.17.0-ALPHA.2), 1 week ago) - Generic data grids for Symfony applications, support Doctrine and custom drivers, sorting, filtering, actions and field types.
 - [Sylius/Stack](https://github.com/Sylius/Stack) ([v0.16.1](https://github.com/Sylius/Stack/releases/tag/v0.16.1), 2 weeks ago) - The Sylius stack is a set of tools for your Symfony projects.
 
@@ -28,7 +28,7 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 
 - [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG) (2 weeks ago)
 - [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website (2 weeks ago)
-- [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects. (2 weeks ago)
+- [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects. (3 weeks ago)
 - [stlgaits/linkedin-banner-preview](https://github.com/stlgaits/linkedin-banner-preview) - Preview your LinkedIn banner on company pages and profiles, desktop and mobile. Single-file build, nothing leaves your browser. (4 weeks ago)
 - [opencolibri/starter](https://github.com/opencolibri/starter) - Colibri Starter: Castor tooling to bootstrap and customize Sylius applications (monorepo of all opencolibri/starter-* packages) (1 month ago)
 - [opencolibri/starter-website](https://github.com/opencolibri/starter-website) - Former website of Colibri Starter, moved to the website/ folder of opencolibri/starter. (1 month ago)
