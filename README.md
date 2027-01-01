@@ -26,8 +26,8 @@ Once upon a time, I used to be an MFL Teacher 👩‍🏫 (French & Spanish) in 
 #### 👷 Latest projects I've contributed to :
 
 
-- [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG) (2 weeks ago)
-- [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website (2 weeks ago)
+- [opencolibri/assets](https://github.com/opencolibri/assets) - OpenColibri brand assets: logo and icon, standard and negative versions (SVG, PDF, JPG) (3 weeks ago)
+- [opencolibri/opencolibri.github.io](https://github.com/opencolibri/opencolibri.github.io) - Organization website (3 weeks ago)
 - [Sylius/Stack](https://github.com/Sylius/Stack) - The Sylius stack is a set of tools for your Symfony projects. (3 weeks ago)
 - [stlgaits/linkedin-banner-preview](https://github.com/stlgaits/linkedin-banner-preview) - Preview your LinkedIn banner on company pages and profiles, desktop and mobile. Single-file build, nothing leaves your browser. (1 month ago)
 - [opencolibri/starter](https://github.com/opencolibri/starter) - Colibri Starter: Castor tooling to bootstrap and customize Sylius applications (monorepo of all opencolibri/starter-* packages) (1 month ago)
